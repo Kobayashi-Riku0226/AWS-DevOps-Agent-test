@@ -1,0 +1,9 @@
+aws_region          = "ap-northeast-1"
+vpc_cidr            = "172.17.0.0/16"
+public_subnet_cidrs = ["172.17.1.0/24", "172.17.2.0/24"]
+availability_zones  = ["ap-northeast-1a", "ap-northeast-1c"]
+instance_type       = "t3.micro"
+ami_id              = "ami-0478d64d580a0c8e5"
+key_name            = "ec2-test"
+project_name        = "devops-agent-test-alb-ec2"
+allowed_cidr        = "0.0.0.0/32"
